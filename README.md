@@ -83,14 +83,7 @@ Currently at **Big Kitty Labs** (Columbus, OH), building agentic AI infrastructu
 
 ---
 
-## Open To
-
-I'm exploring **full-time opportunities** in AI/ML engineering, full-stack development, or platform/infrastructure roles — especially teams working on serious agentic AI systems, developer tooling, or high-scale distributed platforms.
+## Contact
 
 📬 Reach me at **atharvapingale@gmail.com** or on [LinkedIn](https://linkedin.com/in/atharvapingale)
 
----
-
-<div align="center">
-<sub>Columbus, OH · Open to remote & relocation</sub>
-</div>
